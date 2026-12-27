@@ -1,8 +1,8 @@
 {
-  "version": "1.1.29",
-  "notes": "修复 HP 1020/P1005/P1007 失败复位后不重载启动固件；测试页失败显示具体阶段与 USB 送达统计",
+  "version": "1.1.30",
+  "notes": "新增 Brother MFC-7470D（BR-Script3）、EPSON L3151（ESC/P-R 实测版）驱动；已由我方实测的型号不重复植入",
   "urls": [
-    "https://fastly.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@c9e1dd568935d1289eb3578f5a17148e0ab1a5b6/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@c9e1dd568935d1289eb3578f5a17148e0ab1a5b6/pb.bin"
+    "https://fastly.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@8dea811bd39b729cc098769d7344904907cc90d8/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@8dea811bd39b729cc098769d7344904907cc90d8/pb.bin"
   ]
 }
