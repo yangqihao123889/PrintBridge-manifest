@@ -1,10 +1,8 @@
 {
-  "version": "1.1.27",
-  "notes": "优化在线升级：腾讯云 COS 国内主源 + 多镜像自动切换、断线断点续传",
+  "version": "1.1.28",
+  "notes": "修复 HP CP1025 彩色激光打印失败：USB 回读排空、补齐 PJL 头并加入细粒度失败诊断",
   "urls": [
-    "https://printbridge-fw-1303020297.cos.ap-beijing.myqcloud.com/fw/pb.bin",
-    "https://fastly.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@3c42f80121d5b8afa6d4fb5591eefc7cdf41269a/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@3c42f80121d5b8afa6d4fb5591eefc7cdf41269a/pb.bin",
-    "https://testingcf.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@3c42f80121d5b8afa6d4fb5591eefc7cdf41269a/pb.bin"
+    "https://fastly.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@927fa7b5312f24a9cc98c819ae7457e059cff606/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@927fa7b5312f24a9cc98c819ae7457e059cff606/pb.bin"
   ]
 }
