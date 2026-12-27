@@ -2,7 +2,8 @@
   "version": "1.1.30",
   "notes": "新增 Brother MFC-7470D（BR-Script3）、EPSON L3151（ESC/P-R 实测版）驱动；已由我方实测的型号不重复植入",
   "urls": [
-    "https://fastly.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@8dea811bd39b729cc098769d7344904907cc90d8/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@8dea811bd39b729cc098769d7344904907cc90d8/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/8dea811bd39b729cc098769d7344904907cc90d8/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/8dea811bd39b729cc098769d7344904907cc90d8/pb.bin",
+    "https://fastly.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@8dea811bd39b729cc098769d7344904907cc90d8/pb.bin"
   ]
 }
