@@ -1,4 +1,4 @@
 {
-  "notes": "修复配网后 AirPrint 找不到打印机；测试页打印成功后自动上报云端并标记「测试成功」",
-  "version": "1.1.24"
+  "notes": "修复配网后 AirPrint 找不到打印机：mDNS 改为短名称 PrintBridge-XXXX，并在切到路由器网络后完整重建 mDNS 广播；测试页成功自动标记保留",
+  "version": "1.1.25"
 }
