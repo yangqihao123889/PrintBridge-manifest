@@ -1,4 +1,9 @@
 {
-  "notes": "修复 HP LaserJet Pro CP1025 / CP1025nw 打印卡住（去掉触发打印机 USB 回传状态导致卡死的 PJL 查询，并按 foo2zjs 对齐 A4 宽度与 JBIG 参数）",
-  "version": "1.1.26"
+  "version": "1.1.27",
+  "notes": "优化在线升级：多镜像自动切换、断线断点续传，优先直连 jsDelivr 下载",
+  "urls": [
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@3c42f80121d5b8afa6d4fb5591eefc7cdf41269a/pb.bin",
+    "https://fastly.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@3c42f80121d5b8afa6d4fb5591eefc7cdf41269a/pb.bin",
+    "https://testingcf.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@3c42f80121d5b8afa6d4fb5591eefc7cdf41269a/pb.bin"
+  ]
 }
