@@ -1,8 +1,8 @@
 {
-  "version": "1.1.28",
-  "notes": "修复 HP CP1025 彩色激光打印失败：USB 回读排空、补齐 PJL 头并加入细粒度失败诊断",
+  "version": "1.1.29",
+  "notes": "修复 HP 1020/P1005/P1007 失败复位后不重载启动固件；测试页失败显示具体阶段与 USB 送达统计",
   "urls": [
-    "https://fastly.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@927fa7b5312f24a9cc98c819ae7457e059cff606/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@927fa7b5312f24a9cc98c819ae7457e059cff606/pb.bin"
+    "https://fastly.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@c9e1dd568935d1289eb3578f5a17148e0ab1a5b6/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@c9e1dd568935d1289eb3578f5a17148e0ab1a5b6/pb.bin"
   ]
 }
