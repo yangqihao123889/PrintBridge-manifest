@@ -1,9 +1,9 @@
 {
-  "version": "1.1.30",
-  "notes": "新增 Brother MFC-7470D（BR-Script3）、EPSON L3151（ESC/P-R 实测版）驱动；已由我方实测的型号不重复植入",
+  "version": "1.1.31",
+  "notes": "修复在线升级在部分网络下失败并误报 HTTP 0：新增 GitHub raw / ghproxy 镜像，连接失败自动重试并显示真实错误",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/8dea811bd39b729cc098769d7344904907cc90d8/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/8dea811bd39b729cc098769d7344904907cc90d8/pb.bin",
-    "https://fastly.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@8dea811bd39b729cc098769d7344904907cc90d8/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/147dc5ad0152b173fbd38424036425a8cee7c4d6/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/147dc5ad0152b173fbd38424036425a8cee7c4d6/pb.bin",
+    "https://fastly.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@147dc5ad0152b173fbd38424036425a8cee7c4d6/pb.bin"
   ]
 }
