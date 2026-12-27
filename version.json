@@ -1,4 +1,4 @@
 {
-  "version": "1.1.17",
-  "notes": "配网页中间提示改为配网成功说明文案"
+  "version": "1.1.18",
+  "notes": "设备地址改为 PrintBridge.local；还原设置页中间提示文案"
 }
