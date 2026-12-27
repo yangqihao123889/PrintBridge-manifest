@@ -1,4 +1,4 @@
 {
-  "version": "1.1.18",
-  "notes": "设备地址改为 PrintBridge.local；还原设置页中间提示文案"
+  "version": "1.1.19",
+  "notes": "HP1020 冷启动增加 3 秒就绪等待，修正 FWVER 兼容与端口就绪放行"
 }
