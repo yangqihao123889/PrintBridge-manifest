@@ -1,4 +1,4 @@
 {
-  "version": "1.1.19",
-  "notes": "HP1020 冷启动增加 3 秒就绪等待，修正 FWVER 兼容与端口就绪放行"
+  "version": "1.1.20",
+  "notes": "修复 HP LaserJet P1007 / XQX 打印不清晰和传输失败（1200×600 BPP=2）；新增 Epson ET-2400 打印驱动"
 }
