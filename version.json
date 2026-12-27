@@ -1,4 +1,4 @@
 {
-  "version": "1.1.4",
-  "notes": "Epson ESC/P2 360x120 2-bit VSD 修复 L313 空白页"
+  "version": "1.1.5",
+  "notes": "新增云端错误记录：USB 诊断错误和打印测试页失败上报；含 Epson L313 空白页修复"
 }
