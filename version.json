@@ -2,8 +2,8 @@
   "version": "1.1.27",
   "notes": "优化在线升级：多镜像自动切换、断线断点续传，优先直连 jsDelivr 下载",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@3c42f80121d5b8afa6d4fb5591eefc7cdf41269a/pb.bin",
     "https://fastly.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@3c42f80121d5b8afa6d4fb5591eefc7cdf41269a/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@3c42f80121d5b8afa6d4fb5591eefc7cdf41269a/pb.bin",
     "https://testingcf.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@3c42f80121d5b8afa6d4fb5591eefc7cdf41269a/pb.bin"
   ]
 }
