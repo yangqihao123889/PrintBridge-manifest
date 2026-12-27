@@ -1,4 +1,4 @@
 {
-  "notes": "修复配网后 AirPrint 找不到打印机：mDNS 改为短名称 PrintBridge-XXXX，并在切到路由器网络后完整重建 mDNS 广播；测试页成功自动标记保留",
-  "version": "1.1.25"
+  "notes": "修复 HP LaserJet Pro CP1025 / CP1025nw 打印卡住（去掉触发打印机 USB 回传状态导致卡死的 PJL 查询，并按 foo2zjs 对齐 A4 宽度与 JBIG 参数）",
+  "version": "1.1.26"
 }
