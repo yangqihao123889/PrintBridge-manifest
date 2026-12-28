@@ -1,9 +1,9 @@
 {
-  "version": "1.1.32",
-  "notes": "修复电脑添加打印机与隔空打印显示“PrintBridge-XXXX”盒子名：mDNS/IPP 名称改为显示实际打印机型号",
+  "version": "1.1.33",
+  "notes": "注入 OnePrint 三星 SCX-3400 Series 专用驱动（QPDL v2，04e8:344f 自动匹配优先于通用 QPDL v3）；未真机验证",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/025ccd0a45348551aa5f5e93ebe12b9ebbf35bec/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/025ccd0a45348551aa5f5e93ebe12b9ebbf35bec/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@025ccd0a45348551aa5f5e93ebe12b9ebbf35bec/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/e67dfc1f40da41a18d793b1068be9f5bc2c11468/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/e67dfc1f40da41a18d793b1068be9f5bc2c11468/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@e67dfc1f40da41a18d793b1068be9f5bc2c11468/pb.bin"
   ]
 }
