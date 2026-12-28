@@ -1,9 +1,9 @@
 {
-  "version": "1.1.41",
-  "notes": "修复 HP Color Laser 150a / 150nw 测试页无数据传输、不打印：降低 SPL-C 驱动内存峰值并扩大 PSRAM 预留；修正驱动未出数据时误报“数据已全部送达”",
+  "version": "1.1.42",
+  "notes": "彩色打印机打印测试页改为彩色：新增黑/红/绿/蓝/青/品红/黄/白色彩条与 RGB 渐变，彩色驱动发送 24 位彩色 URF；黑白打印机仍保持灰度测试页",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/cf59d7d96248996f46d2b7712e2ca0137f519af1/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/cf59d7d96248996f46d2b7712e2ca0137f519af1/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@cf59d7d96248996f46d2b7712e2ca0137f519af1/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/607aeb94d40e07eac6159ff6bf17c590cdbc675a/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/607aeb94d40e07eac6159ff6bf17c590cdbc675a/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@607aeb94d40e07eac6159ff6bf17c590cdbc675a/pb.bin"
   ]
 }
