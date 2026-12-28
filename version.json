@@ -1,9 +1,9 @@
 {
-  "version": "1.1.44",
-  "notes": "新增 Canon G2000 series（G2800，04a9:1795）BJL 彩色打印/扫描驱动；含上版 Samsung SCX-3400/3401 改用 QPDL v3 修复",
+  "version": "1.1.46",
+  "notes": "测试版：HP LaserJet Pro CP1025 彩色打印改为双核并行编码，提升彩色页处理速度；包含上版通用 PDL 直通与 AirPrint 原生格式动态声明（CP1025 速度优化待真机试打反馈）",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/160703a40a135e43c66d0adfa5bf0c6074dfc065/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/160703a40a135e43c66d0adfa5bf0c6074dfc065/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@160703a40a135e43c66d0adfa5bf0c6074dfc065/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/21da9826d6a4967812bf5b7e70bde729cd2f16bc/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/21da9826d6a4967812bf5b7e70bde729cd2f16bc/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@21da9826d6a4967812bf5b7e70bde729cd2f16bc/pb.bin"
   ]
 }
