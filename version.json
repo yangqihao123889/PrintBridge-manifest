@@ -1,9 +1,9 @@
 {
-  "version": "1.1.36",
-  "notes": "新增 HP LaserJet Pro MFP M132a（USB 03f0:622a）PCLmS 驱动匹配，沿用 M125/M126 的 PCLmS 协议实现；尚未真机验证",
+  "version": "1.1.37",
+  "notes": "优化 HP LaserJet Pro CP1025 彩色打印速度：跳过空白/纯黑灰度平面、优化误差扩散与 JBIG1 编码，输出画质不变",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/48404d629d37b72e762d061cf94538394d39cb34/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/48404d629d37b72e762d061cf94538394d39cb34/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@48404d629d37b72e762d061cf94538394d39cb34/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/b45e1b6cf86e5868ff0aa5f7299e876971fb2c11/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/b45e1b6cf86e5868ff0aa5f7299e876971fb2c11/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@b45e1b6cf86e5868ff0aa5f7299e876971fb2c11/pb.bin"
   ]
 }
