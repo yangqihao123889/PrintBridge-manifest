@@ -1,9 +1,9 @@
 {
-  "version": "1.1.42",
-  "notes": "彩色打印机打印测试页改为彩色：新增黑/红/绿/蓝/青/品红/黄/白色彩条与 RGB 渐变，彩色驱动发送 24 位彩色 URF；黑白打印机仍保持灰度测试页",
+  "version": "1.1.43",
+  "notes": "修复 Samsung SCX-3400 / SCX-3401 打印报 INTERNAL ERROR - Undefined Command：改用 QPDL v3 驱动，移除错误的 QPDL v2 参考驱动匹配",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/607aeb94d40e07eac6159ff6bf17c590cdbc675a/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/607aeb94d40e07eac6159ff6bf17c590cdbc675a/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@607aeb94d40e07eac6159ff6bf17c590cdbc675a/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/c67dbbf74df29ba67b9b5eadcc84deb8241e8277/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/c67dbbf74df29ba67b9b5eadcc84deb8241e8277/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@c67dbbf74df29ba67b9b5eadcc84deb8241e8277/pb.bin"
   ]
 }
