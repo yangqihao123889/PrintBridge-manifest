@@ -1,9 +1,9 @@
 {
-  "version": "1.1.35",
-  "notes": "修复 HP LaserJet M1005 MFP 被错误显示为 HP LaserJet P1005 / XQX：按 USB ID 03f0:3b17 单独识别 M1005 MFP 型号并保留 XQX 打印协议",
+  "version": "1.1.36",
+  "notes": "新增 HP LaserJet Pro MFP M132a（USB 03f0:622a）PCLmS 驱动匹配，沿用 M125/M126 的 PCLmS 协议实现；尚未真机验证",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/33f0ec87cb38a03424d70d58f5328eb51bb018f7/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/33f0ec87cb38a03424d70d58f5328eb51bb018f7/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@33f0ec87cb38a03424d70d58f5328eb51bb018f7/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/48404d629d37b72e762d061cf94538394d39cb34/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/48404d629d37b72e762d061cf94538394d39cb34/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@48404d629d37b72e762d061cf94538394d39cb34/pb.bin"
   ]
 }
