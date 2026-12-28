@@ -1,9 +1,9 @@
 {
-  "version": "1.1.39",
-  "notes": "修复 HP Color Laser 150a / 150nw（03f0:ea2a）SPL-C 驱动协议：对齐 HP 官方 rastertospl 的 PJL、页头、CMYK 全平面顺序、32 字节对齐与页尾结束命令（待真机验证）",
+  "version": "1.1.40",
+  "notes": "新增三星 SCX-3200 系列（SCX-3201 等，USB 04e8:3441）平板扫描支持：移植 SANE xerox_mfp 协议并新增专用 SCX-3200 驱动，打印沿用 QPDL v3（扫描待真机验证）",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/9fde35b40602fc9b678af1347bc61c2bb827bc55/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/9fde35b40602fc9b678af1347bc61c2bb827bc55/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@9fde35b40602fc9b678af1347bc61c2bb827bc55/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/280a7cb42a03dcb5f960ae1c798d655319925160/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/280a7cb42a03dcb5f960ae1c798d655319925160/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@280a7cb42a03dcb5f960ae1c798d655319925160/pb.bin"
   ]
 }
