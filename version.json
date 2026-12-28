@@ -1,9 +1,9 @@
 {
-  "version": "1.1.33",
-  "notes": "注入 OnePrint 三星 SCX-3400 Series 专用驱动（QPDL v2，04e8:344f 自动匹配优先于通用 QPDL v3）；未真机验证",
+  "version": "1.1.34",
+  "notes": "修复在线升级版本检查读到旧缓存：版本清单改走 Cloudflare Pages 不缓存入口；未发现新版本时不显示在线升级按钮",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/e67dfc1f40da41a18d793b1068be9f5bc2c11468/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/e67dfc1f40da41a18d793b1068be9f5bc2c11468/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@e67dfc1f40da41a18d793b1068be9f5bc2c11468/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/0d8a81f71ab8082b45a19fb6090e2f6ac7210610/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/0d8a81f71ab8082b45a19fb6090e2f6ac7210610/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@0d8a81f71ab8082b45a19fb6090e2f6ac7210610/pb.bin"
   ]
 }
