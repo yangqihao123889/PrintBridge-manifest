@@ -1,9 +1,9 @@
 {
-  "version": "1.1.31",
-  "notes": "修复在线升级在部分网络下失败并误报 HTTP 0：新增 GitHub raw / ghproxy 镜像，连接失败自动重试并显示真实错误",
+  "version": "1.1.32",
+  "notes": "修复电脑添加打印机与隔空打印显示“PrintBridge-XXXX”盒子名：mDNS/IPP 名称改为显示实际打印机型号",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/147dc5ad0152b173fbd38424036425a8cee7c4d6/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/147dc5ad0152b173fbd38424036425a8cee7c4d6/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@147dc5ad0152b173fbd38424036425a8cee7c4d6/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/025ccd0a45348551aa5f5e93ebe12b9ebbf35bec/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/025ccd0a45348551aa5f5e93ebe12b9ebbf35bec/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@025ccd0a45348551aa5f5e93ebe12b9ebbf35bec/pb.bin"
   ]
 }
