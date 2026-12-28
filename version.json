@@ -1,9 +1,9 @@
 {
-  "version": "1.1.38",
-  "notes": "新增 HP Color Laser 150a / 150nw（USB 03f0:ea2a）SPL-C 彩色驱动（移植自上游 clean-room QPDL v5 驱动，待真机验证）；优化彩色驱动内存占用",
+  "version": "1.1.39",
+  "notes": "修复 HP Color Laser 150a / 150nw（03f0:ea2a）SPL-C 驱动协议：对齐 HP 官方 rastertospl 的 PJL、页头、CMYK 全平面顺序、32 字节对齐与页尾结束命令（待真机验证）",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/07a2af953077632d44051eb35b1ca7169eebed1b/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/07a2af953077632d44051eb35b1ca7169eebed1b/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@07a2af953077632d44051eb35b1ca7169eebed1b/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/9fde35b40602fc9b678af1347bc61c2bb827bc55/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/9fde35b40602fc9b678af1347bc61c2bb827bc55/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@9fde35b40602fc9b678af1347bc61c2bb827bc55/pb.bin"
   ]
 }
