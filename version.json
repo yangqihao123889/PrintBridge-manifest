@@ -1,9 +1,9 @@
 {
-  "version": "1.1.66",
-  "notes": "V1.1.66 LBP3000 打印流程修复：修正 CAPT 状态位（CMD_BUSY 改为 bit2，之前误把 ERROR 位当忙位），SetJobInfo2 保留区改回全零并修正 job-end 标志；数据发送改为每个色带前轮询 GetBasicStatus/BufLevel（之前每 16 块约 72KB 才查，导致 0xE0A0 超时卡死）；补齐 CAPT_SET_POWER_DOWN、GoOnline 8 字节负载，修正页尾 StartPrint 与 ReleaseUnit 流程，D0A0 墨粉浓度 1F。保留 V1.1.62 USB OUT 提速与 V1.1.63 CAPT IN 修复。尚未真机复测，升级后请点测试页并反馈 USB 诊断。",
+  "version": "1.1.67",
+  "notes": "V1.1.67 LBP3000 修复：V1.1.66 初始化阶段新增的 0xE0BA 指令和 8 字节 GoOnline 导致打印机静默（GetBasicStatus 0xE0A0 超时），已恢复为 V1.1.65 能正常进入数据发送阶段的初始化序列（16 字节 GoOnline、不发 0xE0BA）。保留状态位修正、按色带轮询 BufLevel、页尾 StartPrint/ReleaseUnit 修复。若测试前打印机停在旧状态，请先断电重启打印机。尚未真机复测，升级后请点测试页并反馈 USB 诊断。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/8759ea5e9fad7eb1f26a50b80428560bc644cbda/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/8759ea5e9fad7eb1f26a50b80428560bc644cbda/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@8759ea5e9fad7eb1f26a50b80428560bc644cbda/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/6456b9df6f0952342f2df4eb191a636791490257/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/6456b9df6f0952342f2df4eb191a636791490257/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@6456b9df6f0952342f2df4eb191a636791490257/pb.bin"
   ]
 }
