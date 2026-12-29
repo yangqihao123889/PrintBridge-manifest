@@ -1,9 +1,9 @@
 {
-  "version": "1.1.76",
-  "notes": "V1.1.76 加速 Lenovo M7268 打印测试页：测试页改为固件内置预编码的 A4 600dpi LHPL 数据（6820 行，与原实时生成内容一致），不再在 ESP32 上实时编码约 3500 万像素的 JBIG，点「打印测试页」可直接快速发送。V1.1.75 的页高与纸型码修复保留。AirPrint/普通打印仍走实时驱动。",
+  "version": "1.1.77",
+  "notes": "V1.1.77 修复 Canon LBP3000（04a9:266a）CAPT 打印：恢复与 OnePrint 0.4.56 一致的 LBP3000 协议流程（E0A6 初始化、JOB_BEGIN 0x00 00 1E 00 标识、Hi-SCoA 带编码、页结束流程），并修复 USB 小包被 4KB 缓冲合并的问题——每个 CAPT 命令/数据包独立提交并等待传输完成，解决打印过程中 E0A0 状态查询无应答（band-poll / job-ident 超时）。V1.1.76 的 Lenovo M7268 测试页加速保留。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/bcb62dd07c23c7db1ef2543ca622533d617611af/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/bcb62dd07c23c7db1ef2543ca622533d617611af/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@bcb62dd07c23c7db1ef2543ca622533d617611af/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/4345db10a424d803ecb819102c1a431e873493ca/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/4345db10a424d803ecb819102c1a431e873493ca/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@4345db10a424d803ecb819102c1a431e873493ca/pb.bin"
   ]
 }
