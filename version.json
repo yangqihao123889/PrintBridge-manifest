@@ -1,9 +1,9 @@
 {
-  "version": "1.1.46",
-  "notes": "测试版：HP LaserJet Pro CP1025 彩色打印改为双核并行编码，提升彩色页处理速度；包含上版通用 PDL 直通与 AirPrint 原生格式动态声明（CP1025 速度优化待真机试打反馈）",
+  "version": "1.1.47",
+  "notes": "测试版：爱普生 L310 改用 ESC/P-R 驱动并修正测试页白纸问题，同时修正 ESC/P2 页面尺寸与收尾命令；请升级后重新打印测试页反馈",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/21da9826d6a4967812bf5b7e70bde729cd2f16bc/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/21da9826d6a4967812bf5b7e70bde729cd2f16bc/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@21da9826d6a4967812bf5b7e70bde729cd2f16bc/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/811d4a003fe8103c746db01ec0daf372dc3f6834/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/811d4a003fe8103c746db01ec0daf372dc3f6834/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@811d4a003fe8103c746db01ec0daf372dc3f6834/pb.bin"
   ]
 }
