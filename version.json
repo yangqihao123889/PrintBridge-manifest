@@ -1,9 +1,9 @@
 {
-  "version": "1.1.63",
-  "notes": "V1.1.63 CAPT 修复版：在 V1.1.61 的 CAPT 批量 IN 长度修复基础上，新增 USB 批量 IN 端点 STALL 后的恢复（CLEAR_FEATURE ENDPOINT_HALT）、回读在途冲突自愈和更细的回读诊断事件，并在 CAPT_IDENT（0xA1A1）失败后清状态自动重试一次；同时包含 V1.1.62 打印提速：USB 批量 OUT 缓冲启动时按 4096→2048→1024 自适应协商，减少全速 USB 小包传输的帧间隙开销。CAPT 修复尚未真机验证，请升级后查看 USB 诊断结果。",
+  "version": "1.1.64",
+  "notes": "V1.1.64 LBP3000 数据流控修复版：定位 V1.1.63 失败在 C0A0 数据发送阶段——单条 41KB 数据命令过大且发送期间不查 BufLevel，LBP3000 接收 32KB 后 NAK。本版将 IC_VIDEO_DATA 改为 8KB 分块并在每块后轮询 GetBasicStatus/BufLevel 流控，超过 2MB 的大页支持中途 StartPrint 流式打印；修正 capt_wait_ready 状态位（改为等待 CMD_BUSY），按 captdriver val 补齐 LBP3000 初始化顺序（SetPowerDown、清错、8 字节 GoOnline）、末带 EOB type=1 及页/作业结束时序。包含 V1.1.62 OUT 自适应提速与 V1.1.63 CAPT IN 端点恢复。尚未真机验证，请升级后查看 USB 诊断结果。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/c7a2aeb8262343804c08b2e5e39f58e67975cc58/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/c7a2aeb8262343804c08b2e5e39f58e67975cc58/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@c7a2aeb8262343804c08b2e5e39f58e67975cc58/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/35b54a150767865876dd681070f8ff851989e425/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/35b54a150767865876dd681070f8ff851989e425/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@35b54a150767865876dd681070f8ff851989e425/pb.bin"
   ]
 }
