@@ -1,9 +1,9 @@
 {
-  "version": "1.1.60",
-  "notes": "修复 Canon LBP3000（CAPT）打印在 0xA1A1 握手指令处报「no-reply」的问题：CAPT 打印机不再让后台状态轮询占用批量 IN 端点；补齐 LBP3000 官方数据模式（128 行压缩带、页边距与页面参数）、上线握手和短状态应答识别；同时修正驱动启动失败时误报「打印任务完成」。本版还包含 V1.1.59 手机 AirPrint 提速（300dpi 抖动只计算一次、累加器替代逐像素 64 位除法、默认提供 300dpi）以及 V1.1.58 的 Windows 添加打印机名称修复。",
+  "version": "1.1.61",
+  "notes": "修复 Canon LBP3000（CAPT）批量 IN 回读始终失败的问题：ESP-IDF USB 主机要求批量 IN 传输长度必须是端点最大包长（512 字节）的整数倍，此前按调用方 4~256 字节的可变长度提交，全部被主机直接拒绝（usb-read / 0xA1A1）。现在固定按 1024 字节完整缓冲区提交，再按调用方需求拷贝；同时将 LBP3000 驱动握手流程对齐 captdriver：IDENT→状态→START_0→JOB_BEGIN→作业设置→E0A6{0,0}→等待就绪，不再执行多余的清错/上线指令。本版仍包含 V1.1.60 的 LBP3000 官方数据模式与失败误报修复、V1.1.59 手机 AirPrint 提速和 V1.1.58 Windows 添加打印机名称修复。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/4d9c241a7f639030e5dcec83dfed2845f71c0941/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/4d9c241a7f639030e5dcec83dfed2845f71c0941/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@4d9c241a7f639030e5dcec83dfed2845f71c0941/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/0776d0c82e9a0dfb13e341be9c6b89bd2b48be61/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/0776d0c82e9a0dfb13e341be9c6b89bd2b48be61/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@0776d0c82e9a0dfb13e341be9c6b89bd2b48be61/pb.bin"
   ]
 }
