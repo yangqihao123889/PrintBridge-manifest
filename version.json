@@ -1,9 +1,9 @@
 {
-  "version": "1.1.58",
-  "notes": "修复 Windows 添加打印机时因与打印机自带 Wi-Fi Direct 同名而配对失败、提示「输入码无效」：网络名称改为「型号 - PrintBridge」，电脑添加时请选择带「- PrintBridge」后缀的条目；同时包含 V1.1.57 的 HP CP1025 / CP1025nw 彩色大页面打印修复。",
+  "version": "1.1.60",
+  "notes": "修复 Canon LBP3000（CAPT）打印在 0xA1A1 握手指令处报「no-reply」的问题：CAPT 打印机不再让后台状态轮询占用批量 IN 端点；补齐 LBP3000 官方数据模式（128 行压缩带、页边距与页面参数）、上线握手和短状态应答识别；同时修正驱动启动失败时误报「打印任务完成」。本版还包含 V1.1.59 手机 AirPrint 提速（300dpi 抖动只计算一次、累加器替代逐像素 64 位除法、默认提供 300dpi）以及 V1.1.58 的 Windows 添加打印机名称修复。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/2c33d5ff624bb1bbd6a001a5b8a30f200aac7964/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/2c33d5ff624bb1bbd6a001a5b8a30f200aac7964/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@2c33d5ff624bb1bbd6a001a5b8a30f200aac7964/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/4d9c241a7f639030e5dcec83dfed2845f71c0941/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/4d9c241a7f639030e5dcec83dfed2845f71c0941/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@4d9c241a7f639030e5dcec83dfed2845f71c0941/pb.bin"
   ]
 }
