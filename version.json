@@ -1,9 +1,9 @@
 {
-  "version": "1.1.47",
-  "notes": "测试版：爱普生 L310 改用 ESC/P-R 驱动并修正测试页白纸问题，同时修正 ESC/P2 页面尺寸与收尾命令；请升级后重新打印测试页反馈",
+  "version": "1.1.48",
+  "notes": "支持趣打印（PrinterShare）：修复通过趣打印发送任务报 IPP 1034 错误，自动识别其原始打印数据并直通 USB 打印；升级后请用趣打印测试反馈",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/811d4a003fe8103c746db01ec0daf372dc3f6834/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/811d4a003fe8103c746db01ec0daf372dc3f6834/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@811d4a003fe8103c746db01ec0daf372dc3f6834/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/d097904344d152685bf2a1f195ec617cbcbf7e1a/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/d097904344d152685bf2a1f195ec617cbcbf7e1a/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@d097904344d152685bf2a1f195ec617cbcbf7e1a/pb.bin"
   ]
 }
