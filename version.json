@@ -1,9 +1,9 @@
 {
-  "version": "1.1.67",
-  "notes": "V1.1.67 LBP3000 修复：V1.1.66 初始化阶段新增的 0xE0BA 指令和 8 字节 GoOnline 导致打印机静默（GetBasicStatus 0xE0A0 超时），已恢复为 V1.1.65 能正常进入数据发送阶段的初始化序列（16 字节 GoOnline、不发 0xE0BA）。保留状态位修正、按色带轮询 BufLevel、页尾 StartPrint/ReleaseUnit 修复。若测试前打印机停在旧状态，请先断电重启打印机。尚未真机复测，升级后请点测试页并反馈 USB 诊断。",
+  "version": "1.1.68",
+  "notes": "V1.1.68 LBP3000 修复与诊断：1) 修复丢弃过期回包时未排空其剩余负载导致的收流错位；2) 兼容 4 字节零负载回包，不再误判为 no-reply；3) D0A9 页面参数单独发送并等待 20ms，且每页首个色带前不再立即轮询状态（首块数据后再查，与 Windows/Linux 顺序一致）；4) 已离线时跳过 GoOffline，SetJobInfo2 补全时区/日期字段；5) 错误信息带阶段标记（如 no-reply[band-poll,6,85E0...]），便于定位。升级后请先断电重启打印机再点测试页；若仍失败请把 USB 诊断最新截图发来。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/6456b9df6f0952342f2df4eb191a636791490257/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/6456b9df6f0952342f2df4eb191a636791490257/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@6456b9df6f0952342f2df4eb191a636791490257/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/2434bc33e7ee0a939f0dcd1fa21e744450455ce4/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/2434bc33e7ee0a939f0dcd1fa21e744450455ce4/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@2434bc33e7ee0a939f0dcd1fa21e744450455ce4/pb.bin"
   ]
 }
