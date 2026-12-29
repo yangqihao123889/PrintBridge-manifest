@@ -1,9 +1,9 @@
 {
-  "version": "1.1.56",
-  "notes": "修复 HP LaserJet 1020 Plus 冷启动打印失败：恢复 V1.1.54 稳定的启动固件直发路径，并回退 V1.1.55 的冷启动压缩与体积优化改动；使用 HP 1020 / P1007 的用户请升级本版本。",
+  "version": "1.1.57",
+  "notes": "修复 HP LaserJet Pro CP1025 / CP1025nw 彩色大页面打印失败：压缩平面改为分块缓冲，并在打印时临时借用空闲扫描内存，解决「CP1025 压缩缓冲分配失败（命令 0x0007，状态 0x0004）」；同时包含 V1.1.56 的 HP 1020 Plus / P1005 冷启动修复。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/3dfe4a73ef56a0251fc71450cc0c7ee9bdb3938b/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/3dfe4a73ef56a0251fc71450cc0c7ee9bdb3938b/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@3dfe4a73ef56a0251fc71450cc0c7ee9bdb3938b/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/81d9f9e051ba3daa2949f96c669ee3ccc541eca7/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/81d9f9e051ba3daa2949f96c669ee3ccc541eca7/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@81d9f9e051ba3daa2949f96c669ee3ccc541eca7/pb.bin"
   ]
 }
