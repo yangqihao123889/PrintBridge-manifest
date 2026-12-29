@@ -1,9 +1,9 @@
 {
-  "version": "1.1.49",
-  "notes": "修复固件更新页标题版本号显示旧版本的问题，版本号改为自动读取当前固件；继续支持趣打印（PrinterShare）原始打印数据直通",
+  "version": "1.1.53",
+  "notes": "修复 V1.1.50 起网页压缩导致部分手机浏览器打不开配网页的问题（改回 gzip）；配网后自动获取路由器 DHCP IP；同步启动版本号显示。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/72b5a084b45e3c0a7439b2386424da6d647b9bb9/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/72b5a084b45e3c0a7439b2386424da6d647b9bb9/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@72b5a084b45e3c0a7439b2386424da6d647b9bb9/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/6fe24d2203178946592034fe42ae1d9bc7991ac3/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/6fe24d2203178946592034fe42ae1d9bc7991ac3/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@6fe24d2203178946592034fe42ae1d9bc7991ac3/pb.bin"
   ]
 }
