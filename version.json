@@ -1,9 +1,9 @@
 {
-  "version": "1.1.75",
-  "notes": "V1.1.75 修复 Lenovo M7268（17ef:5639）纸张能出来但全白：按官方 Windows M7268 驱动实测页高，把 A4 光栅高度从 7016 改为 6820（Letter 6404），超出部分上下居中裁剪；页头高度、raw 字节数、JBIG 图像高度同步改为 6820，与官方驱动完全一致。V1.1.74 的纸型码修复保留。升级后请重新插拔 M7268，先在网页点「打印测试页」验证出字，再试 AirPrint。",
+  "version": "1.1.76",
+  "notes": "V1.1.76 加速 Lenovo M7268 打印测试页：测试页改为固件内置预编码的 A4 600dpi LHPL 数据（6820 行，与原实时生成内容一致），不再在 ESP32 上实时编码约 3500 万像素的 JBIG，点「打印测试页」可直接快速发送。V1.1.75 的页高与纸型码修复保留。AirPrint/普通打印仍走实时驱动。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/c37f48409302ab5e42c847d84ce93fa3b3fae637/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/c37f48409302ab5e42c847d84ce93fa3b3fae637/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@c37f48409302ab5e42c847d84ce93fa3b3fae637/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/bcb62dd07c23c7db1ef2543ca622533d617611af/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/bcb62dd07c23c7db1ef2543ca622533d617611af/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@bcb62dd07c23c7db1ef2543ca622533d617611af/pb.bin"
   ]
 }
