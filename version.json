@@ -1,9 +1,9 @@
 {
   "version": "1.1.70",
-  "notes": "V1.1.70 新增内置驱动：Lenovo M7268（USB 17EF:5639，Ricoh LHPL/JBIG 协议）和 Fuji Xerox DocuPrint M115 b（Brother HBP/PCL 1030 兼容协议）。两个机型尚未真机验证，升级后请插上打印机查看「USB 诊断」确认已匹配驱动，再打印测试页；如失败请把 USB 诊断最新截图发来。",
+  "notes": "V1.1.71 修复 Lenovo M7268 打印无反应：修正 LHPL 页头里 DPI 和纸张宽高字段的偏移（此前错位导致打印机收到无效页头后不动作甚至掉线），并去掉 JBIG 条带末尾多余的 0 字节；V1.1.70 的 Fuji Xerox DocuPrint M115 b 驱动保留。升级后请插上 M7268 查看「USB 诊断」确认型号匹配，再点测试页；如仍失败请把最新 USB 诊断截图发来。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/270222c056af3aefd86a23c03cfb04beb04ad9b1/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/270222c056af3aefd86a23c03cfb04beb04ad9b1/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@270222c056af3aefd86a23c03cfb04beb04ad9b1/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/8eca353448a476d056422e9202eef36663c75653/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/8eca353448a476d056422e9202eef36663c75653/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@8eca353448a476d056422e9202eef36663c75653/pb.bin"
   ]
 }
