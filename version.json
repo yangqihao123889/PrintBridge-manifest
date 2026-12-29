@@ -1,9 +1,9 @@
 {
-  "version": "1.1.80",
-  "notes": "V1.1.80 修复 HP LaserJet M1213nf MFP（USB 03f0:052a）型号识别：新增独立 M1213nf 型号，沿用已验证可正常出纸的 XQX 打印协议，不再显示成 HP LaserJet P1005 / XQX。其余驱动功能不变。",
+  "version": "1.1.81",
+  "notes": "V1.1.81 优化版：在 V1.1.80 基础上精简固件体积（约 2.54MB → 2.43MB），关闭 WPA3/WPA-Enterprise、PSRAM 开机自检与 core dump，非关键系统/网页组件启用 -Os，开启 QIO 与更大缓存；打印/扫描等核心驱动保持 -O2，保留 V1.1.80 全部机型修复。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/62ffeaebcda14fc71b5c457cd8bc24be00085a9d/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/62ffeaebcda14fc71b5c457cd8bc24be00085a9d/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@62ffeaebcda14fc71b5c457cd8bc24be00085a9d/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/2ea45fb335424420bf43c8c3149aa3dd2c3dd120/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/2ea45fb335424420bf43c8c3149aa3dd2c3dd120/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@2ea45fb335424420bf43c8c3149aa3dd2c3dd120/pb.bin"
   ]
 }
