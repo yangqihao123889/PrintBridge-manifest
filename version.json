@@ -1,9 +1,9 @@
 {
-  "version": "1.1.73",
-  "notes": "V1.1.73 修复 Lenovo M7268（17ef:5639）测试页传输后不出纸：页面控制头改用官方 SP 150SUw 多功能版格式（byte6=0），测试页高度对齐官方 A4 600dpi 的 7016 像素；保留 V1.1.72 的 Samsung SCX-4621NS 驱动匹配。升级后请重新插拔 M7268，在「USB 诊断」确认已匹配驱动后点测试页。",
+  "version": "1.1.74",
+  "notes": "V1.1.74 修复 Lenovo M7268（17ef:5639）不出纸：按官方 Windows M7268 驱动实测输出修正 LHPL 页头——A4 纸型码 byte6=2、Letter=1（V1.1.73 的 0 是无效码，V1.1.72 的 1 实际是 Letter 码），纸张尺寸改为 2100×2970/2160×2790，sj 任务计数字节补齐，PJL 对齐官方（COPIES=1、MDPXS=0 等），BIH 的 MX 改为 8。保留 V1.1.72 的 Samsung SCX-4621NS 驱动匹配。升级后请重新插拔 M7268，在「USB 诊断」确认已匹配驱动后点测试页。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/f7534d90be4e044e26e674750ec5f942e7e6e3d8/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/f7534d90be4e044e26e674750ec5f942e7e6e3d8/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@f7534d90be4e044e26e674750ec5f942e7e6e3d8/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/c2ac234d2abc4aedafa9f78be1904162e2239f5f/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/c2ac234d2abc4aedafa9f78be1904162e2239f5f/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@c2ac234d2abc4aedafa9f78be1904162e2239f5f/pb.bin"
   ]
 }
