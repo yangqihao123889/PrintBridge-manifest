@@ -1,9 +1,9 @@
 {
-  "version": "1.1.65",
-  "notes": "V1.1.65 LBP3000 协议流程回归验证版：对比发现此前 V1.1.60 起给 LBP3000 加了简化的“专用流程”，跳过了 OnePrint 实物验证的完整初始化（读输入状态、ClearMisPrint/ClearError/DiscardData、GoOnline 16 字节），且 V1.1.63 还把 CAPT_JOB_BEGIN 负载从全零改成 00 00 1E 00，导致握手完成后数据阶段卡住；V1.1.64 又换用 captdriver val 实验流程，主板闪但打印机不动作。本版彻底恢复 OnePrint 实物验证流程：全零 CAPT_JOB_BEGIN、完整 GoOnline 初始化、每页 SetJobInfo2(2)→StartPrint→SetJobInfo2(6)、页尾 EOB，保留 V1.1.62 的 USB 批量 OUT 自适应提速和 V1.1.63 的 CAPT IN 端点恢复。尚未真机复测，请升级后点测试页并把 USB 诊断结果发来。",
+  "version": "1.1.66",
+  "notes": "V1.1.66 LBP3000 打印流程修复：修正 CAPT 状态位（CMD_BUSY 改为 bit2，之前误把 ERROR 位当忙位），SetJobInfo2 保留区改回全零并修正 job-end 标志；数据发送改为每个色带前轮询 GetBasicStatus/BufLevel（之前每 16 块约 72KB 才查，导致 0xE0A0 超时卡死）；补齐 CAPT_SET_POWER_DOWN、GoOnline 8 字节负载，修正页尾 StartPrint 与 ReleaseUnit 流程，D0A0 墨粉浓度 1F。保留 V1.1.62 USB OUT 提速与 V1.1.63 CAPT IN 修复。尚未真机复测，升级后请点测试页并反馈 USB 诊断。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/11dacd66bcd361e2d2deb130d3b446eebf5a5a20/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/11dacd66bcd361e2d2deb130d3b446eebf5a5a20/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@11dacd66bcd361e2d2deb130d3b446eebf5a5a20/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/8759ea5e9fad7eb1f26a50b80428560bc644cbda/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/8759ea5e9fad7eb1f26a50b80428560bc644cbda/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@8759ea5e9fad7eb1f26a50b80428560bc644cbda/pb.bin"
   ]
 }
