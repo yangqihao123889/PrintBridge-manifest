@@ -1,9 +1,9 @@
 {
-  "version": "1.1.72",
-  "notes": "V1.1.72 新增 Samsung SCX-4621NS（SCX-4650 4x21S 系列，USB 04e8:345b）QPDL v3 驱动匹配，并保留 V1.1.71 的 Lenovo M7268 打印修复与 V1.1.70 的 Fuji Xerox DocuPrint M115 b 驱动。升级后请插上 SCX-4621NS 查看「USB 诊断」确认已匹配驱动，再点测试页；如仍失败请把最新 USB 诊断截图发来。",
+  "version": "1.1.73",
+  "notes": "V1.1.73 修复 Lenovo M7268（17ef:5639）测试页传输后不出纸：页面控制头改用官方 SP 150SUw 多功能版格式（byte6=0），测试页高度对齐官方 A4 600dpi 的 7016 像素；保留 V1.1.72 的 Samsung SCX-4621NS 驱动匹配。升级后请重新插拔 M7268，在「USB 诊断」确认已匹配驱动后点测试页。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/c99491f33ceacdf14e83dfce45777f600e106b65/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/c99491f33ceacdf14e83dfce45777f600e106b65/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@c99491f33ceacdf14e83dfce45777f600e106b65/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/f7534d90be4e044e26e674750ec5f942e7e6e3d8/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/f7534d90be4e044e26e674750ec5f942e7e6e3d8/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@f7534d90be4e044e26e674750ec5f942e7e6e3d8/pb.bin"
   ]
 }
