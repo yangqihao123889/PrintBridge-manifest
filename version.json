@@ -1,9 +1,9 @@
 {
-  "version": "1.1.69",
-  "notes": "V1.1.69 修复 Canon G2000 series（G2800）打印任务刚开始就报「驱动未生成打印数据」：PIXMA 渲染缓冲改为内部内存不足时自动回退 PSRAM，避免 AirPrint 占用内存时驱动初始化失败导致 0 字节；同时保留 V1.1.68 的 LBP3000 阶段诊断与协议修复，驱动初始化失败会显示具体原因。升级后请重新点测试页或走 AirPrint 打印；若仍失败请把 USB 诊断最新截图发来。",
+  "version": "1.1.70",
+  "notes": "V1.1.70 新增内置驱动：Lenovo M7268（USB 17EF:5639，Ricoh LHPL/JBIG 协议）和 Fuji Xerox DocuPrint M115 b（Brother HBP/PCL 1030 兼容协议）。两个机型尚未真机验证，升级后请插上打印机查看「USB 诊断」确认已匹配驱动，再打印测试页；如失败请把 USB 诊断最新截图发来。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/bc2be3f4418e552a49d7cd27f4268c111059308f/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/bc2be3f4418e552a49d7cd27f4268c111059308f/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@bc2be3f4418e552a49d7cd27f4268c111059308f/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/270222c056af3aefd86a23c03cfb04beb04ad9b1/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/270222c056af3aefd86a23c03cfb04beb04ad9b1/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@270222c056af3aefd86a23c03cfb04beb04ad9b1/pb.bin"
   ]
 }
