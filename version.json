@@ -1,9 +1,9 @@
 {
-  "version": "1.1.57",
-  "notes": "修复 HP LaserJet Pro CP1025 / CP1025nw 彩色大页面打印失败：压缩平面改为分块缓冲，并在打印时临时借用空闲扫描内存，解决「CP1025 压缩缓冲分配失败（命令 0x0007，状态 0x0004）」；同时包含 V1.1.56 的 HP 1020 Plus / P1005 冷启动修复。",
+  "version": "1.1.58",
+  "notes": "修复 Windows 添加打印机时因与打印机自带 Wi-Fi Direct 同名而配对失败、提示「输入码无效」：网络名称改为「型号 - PrintBridge」，电脑添加时请选择带「- PrintBridge」后缀的条目；同时包含 V1.1.57 的 HP CP1025 / CP1025nw 彩色大页面打印修复。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/81d9f9e051ba3daa2949f96c669ee3ccc541eca7/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/81d9f9e051ba3daa2949f96c669ee3ccc541eca7/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@81d9f9e051ba3daa2949f96c669ee3ccc541eca7/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/2c33d5ff624bb1bbd6a001a5b8a30f200aac7964/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/2c33d5ff624bb1bbd6a001a5b8a30f200aac7964/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@2c33d5ff624bb1bbd6a001a5b8a30f200aac7964/pb.bin"
   ]
 }
