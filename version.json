@@ -1,9 +1,9 @@
 {
-  "version": "1.1.48",
-  "notes": "支持趣打印（PrinterShare）：修复通过趣打印发送任务报 IPP 1034 错误，自动识别其原始打印数据并直通 USB 打印；升级后请用趣打印测试反馈",
+  "version": "1.1.49",
+  "notes": "修复固件更新页标题版本号显示旧版本的问题，版本号改为自动读取当前固件；继续支持趣打印（PrinterShare）原始打印数据直通",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/d097904344d152685bf2a1f195ec617cbcbf7e1a/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/d097904344d152685bf2a1f195ec617cbcbf7e1a/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@d097904344d152685bf2a1f195ec617cbcbf7e1a/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/72b5a084b45e3c0a7439b2386424da6d647b9bb9/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/72b5a084b45e3c0a7439b2386424da6d647b9bb9/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@72b5a084b45e3c0a7439b2386424da6d647b9bb9/pb.bin"
   ]
 }
