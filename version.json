@@ -1,9 +1,9 @@
 {
-  "version": "1.1.53",
-  "notes": "修复 V1.1.50 起网页压缩导致部分手机浏览器打不开配网页的问题（改回 gzip）；配网后自动获取路由器 DHCP IP；同步启动版本号显示。",
+  "version": "1.1.54",
+  "notes": "修复 RAW 9100 打印误报和断开误复位：RAW 9100 成功任务不再记成“驱动未生成打印数据”；电脑端断开连接后继续发送已收到数据，不再复位打印机；清理 USB 诊断重复信息。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/6fe24d2203178946592034fe42ae1d9bc7991ac3/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/6fe24d2203178946592034fe42ae1d9bc7991ac3/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@6fe24d2203178946592034fe42ae1d9bc7991ac3/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/086117ecdf590d87c265e74d8b1c0f6a26106d6c/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/086117ecdf590d87c265e74d8b1c0f6a26106d6c/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@086117ecdf590d87c265e74d8b1c0f6a26106d6c/pb.bin"
   ]
 }
