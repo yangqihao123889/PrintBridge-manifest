@@ -1,9 +1,9 @@
 {
-  "version": "1.1.83",
-  "notes": "V1.1.83 全驱动版（云端回退版本）",
+  "version": "1.1.93",
+  "notes": "V1.1.93 电脑 IPP 缓冲修复版",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/36e9703a4c4cdf41fb93c097ed5bcc89d391b6e9/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/36e9703a4c4cdf41fb93c097ed5bcc89d391b6e9/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@36e9703a4c4cdf41fb93c097ed5bcc89d391b6e9/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/65d92de2a8d351dea2e37ff5898689df9fe7f989/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/65d92de2a8d351dea2e37ff5898689df9fe7f989/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@65d92de2a8d351dea2e37ff5898689df9fe7f989/pb.bin"
   ]
 }
