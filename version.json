@@ -1,9 +1,9 @@
 {
-  "version": "1.1.97",
-  "notes": "V1.1.97 去掉设置页云端机型上报卡片，新增网络流量统计（本次启动上传/下载），含 HP 打印提速优化",
+  "version": "1.1.98",
+  "notes": "V1.1.98 兄弟 DCP-1619/MFC-7360 扫描升级为 24 位彩色输出（CGRAY），修复扫描只有黑白",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/b6c308b700348577dcc831782a766750e719191c/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/b6c308b700348577dcc831782a766750e719191c/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@b6c308b700348577dcc831782a766750e719191c/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/f1fb059ab867d7faaab7c299f4eb0e2bb334abb6/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/f1fb059ab867d7faaab7c299f4eb0e2bb334abb6/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@f1fb059ab867d7faaab7c299f4eb0e2bb334abb6/pb.bin"
   ]
 }
