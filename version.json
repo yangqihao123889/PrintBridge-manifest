@@ -1,9 +1,9 @@
 {
-  "version": "1.1.88",
-  "notes": "V1.1.88 双击 BOOT 测试页改为与网页“打印测试页”同一版式：边框、型号/IP/使用说明、字号样例、灰阶、彩色条、渐变、细线、棋盘格与圆形；按驱动自动黑白/彩色并采用最高分辨率。",
+  "version": "1.1.89",
+  "notes": "V1.1.89 修复佳能喷墨网页测试页只印顶部/出白纸：网页测试页改为设备端直接打印（POST /api/test-page），与双击 BOOT 同一共享测试页；不再由浏览器渲染上传 5.24MB 整页数据。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/ad372d4fb96eb981df548049b064280c87d0af1c/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/ad372d4fb96eb981df548049b064280c87d0af1c/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@ad372d4fb96eb981df548049b064280c87d0af1c/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/e6aad5a37334aae6e823d9529099599353014ea9/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/e6aad5a37334aae6e823d9529099599353014ea9/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@e6aad5a37334aae6e823d9529099599353014ea9/pb.bin"
   ]
 }
