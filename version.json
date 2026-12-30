@@ -1,9 +1,9 @@
 {
-  "version": "1.1.87",
-  "notes": "V1.1.87 双击 BOOT 测试页升级：打印内容会显示当前打印机型号、设备 IP 地址和两行使用说明，覆盖内置栅格驱动及 Canon PIXMA；包含 V1.1.86 网页测试页信息优化、V1.1.85 官方型号表对齐及 OTA 升级失败自动回退机制。",
+  "version": "1.1.88",
+  "notes": "V1.1.88 双击 BOOT 测试页改为与网页“打印测试页”同一版式：边框、型号/IP/使用说明、字号样例、灰阶、彩色条、渐变、细线、棋盘格与圆形；按驱动自动黑白/彩色并采用最高分辨率。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/41799a98cfcbe5e605f5a3e2785f902219c84271/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/41799a98cfcbe5e605f5a3e2785f902219c84271/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@41799a98cfcbe5e605f5a3e2785f902219c84271/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/ad372d4fb96eb981df548049b064280c87d0af1c/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/ad372d4fb96eb981df548049b064280c87d0af1c/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@ad372d4fb96eb981df548049b064280c87d0af1c/pb.bin"
   ]
 }
