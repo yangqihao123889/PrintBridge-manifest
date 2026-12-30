@@ -1,9 +1,9 @@
 {
-  "version": "1.1.89",
-  "notes": "V1.1.89 修复佳能喷墨网页测试页只印顶部/出白纸：网页测试页改为设备端直接打印（POST /api/test-page），与双击 BOOT 同一共享测试页；不再由浏览器渲染上传 5.24MB 整页数据。",
+  "version": "1.1.83",
+  "notes": "V1.1.83 全驱动版（云端回退版本）",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/e6aad5a37334aae6e823d9529099599353014ea9/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/e6aad5a37334aae6e823d9529099599353014ea9/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@e6aad5a37334aae6e823d9529099599353014ea9/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/36e9703a4c4cdf41fb93c097ed5bcc89d391b6e9/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/36e9703a4c4cdf41fb93c097ed5bcc89d391b6e9/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@36e9703a4c4cdf41fb93c097ed5bcc89d391b6e9/pb.bin"
   ]
 }
