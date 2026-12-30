@@ -1,9 +1,9 @@
 {
-  "version": "1.1.82",
-  "notes": "V1.1.82 升级失败自动回退版：OTA 升级后继续保持待确认状态，只有检测到 Wi-Fi 和 AirPrint 正常后才确认新固件；若启动异常、联网或 AirPrint 未就绪，bootloader 会自动回退到上一版固件，避免升级失败变砖。保留 V1.1.81 的体积优化与全部驱动修复。",
+  "version": "1.1.87",
+  "notes": "V1.1.87 双击 BOOT 测试页升级：打印内容会显示当前打印机型号、设备 IP 地址和两行使用说明，覆盖内置栅格驱动及 Canon PIXMA；包含 V1.1.86 网页测试页信息优化、V1.1.85 官方型号表对齐及 OTA 升级失败自动回退机制。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/884f815f92115e3b7c6d3779796b0455d1f61484/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/884f815f92115e3b7c6d3779796b0455d1f61484/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@884f815f92115e3b7c6d3779796b0455d1f61484/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/41799a98cfcbe5e605f5a3e2785f902219c84271/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/41799a98cfcbe5e605f5a3e2785f902219c84271/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@41799a98cfcbe5e605f5a3e2785f902219c84271/pb.bin"
   ]
 }
