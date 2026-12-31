@@ -1,9 +1,9 @@
 {
-  "version": "1.1.101",
-  "notes": "V1.1.101 新增打印记录上报：打印完成后上报设备、型号、来源（手机/电脑/网页/RAW 9100）、文档名、页数、大小、耗时和结果；不保存打印内容。",
+  "version": "1.1.102",
+  "notes": "V1.1.102：针对 Canon LBP3000 电脑端打印响应慢：Windows 端限制为 300 dpi（传输量约降为 1/4），并优化 300→600 dpi 缩放与黑白抖动；其他型号与手机端分辨率不变。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/22ce0af31cf30789286a79fc05dce9e026cff20b/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/22ce0af31cf30789286a79fc05dce9e026cff20b/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@22ce0af31cf30789286a79fc05dce9e026cff20b/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/a31e4a44a35a21a86c85f0b68e9c54cb12a2138b/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/a31e4a44a35a21a86c85f0b68e9c54cb12a2138b/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@a31e4a44a35a21a86c85f0b68e9c54cb12a2138b/pb.bin"
   ]
 }
