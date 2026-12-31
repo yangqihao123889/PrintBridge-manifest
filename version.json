@@ -1,10 +1,10 @@
 {
-  "name": "PrintBridge-V1.1.112-马羊双主题.bin",
-  "version": "1.1.112",
-  "notes": "PrintBridge-V1.1.112-马羊双主题.bin",
+  "name": "PrintBridge-V1.1.113-HP1022修复.bin",
+  "version": "1.1.113",
+  "notes": "PrintBridge-V1.1.113-HP1022修复.bin",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/27ff3b6db37faf8140380af923e07fb5fb5bd41b/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/27ff3b6db37faf8140380af923e07fb5fb5bd41b/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@27ff3b6db37faf8140380af923e07fb5fb5bd41b/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/19441503f8cb328b1c63fc0847c17f7a02ed1c0b/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/19441503f8cb328b1c63fc0847c17f7a02ed1c0b/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@19441503f8cb328b1c63fc0847c17f7a02ed1c0b/pb.bin"
   ]
 }
