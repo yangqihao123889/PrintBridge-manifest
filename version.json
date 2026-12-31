@@ -1,9 +1,9 @@
 {
-  "version": "1.1.99",
-  "notes": "V1.1.99 修复 Canon LBP2900 / CAPT 打印中途 USB 写入停滞（usb-write 0x8800），CAPT 命令改为逐包发送；新增 9110/9111 槽位直通端口和 /api/usb-slots，供 PC 高速打印助手使用。",
+  "version": "1.1.100",
+  "notes": "V1.1.100 基于 V1.1.98 修复 Canon LBP2900 / CAPT 打印中途 USB 写入停滞（usb-write 0x8800），CAPT 命令改为逐包发送；不含高速直通功能。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/be2c0701d4526deebb81756d632d3f23bf001504/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/be2c0701d4526deebb81756d632d3f23bf001504/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@be2c0701d4526deebb81756d632d3f23bf001504/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/f9d1574d332b4d6808408f75347484f5f4fa46b4/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/f9d1574d332b4d6808408f75347484f5f4fa46b4/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@f9d1574d332b4d6808408f75347484f5f4fa46b4/pb.bin"
   ]
 }
