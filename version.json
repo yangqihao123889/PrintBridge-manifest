@@ -1,9 +1,9 @@
 {
-  "version": "1.1.103",
-  "notes": "V1.1.103：修复 Canon G2010 Windows 电脑端“全页照片”打印一半中断、超时重发：Windows 端改为 100 dpi（整页约 2.9MB，可完整缓存后后台打印），再 3 倍放大到打印机 300 dpi 输出。升级后请在 Windows 删除并重新添加 Canon G2010 打印机以刷新分辨率；其他型号和手机端不变。",
+  "version": "1.1.109",
+  "notes": "V1.1.109：设置页「网络流量」新增外网 / 内网分开统计，分别显示上传和下载；外网为云端上报、版本检查、固件 / 驱动下载，内网为电脑、手机等局域网设备的网页访问、打印和扫描。打印驱动和其余功能保持不变。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/ccc401ec050597fe7ccca953200323e9f5e6e8e8/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/ccc401ec050597fe7ccca953200323e9f5e6e8e8/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@ccc401ec050597fe7ccca953200323e9f5e6e8e8/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/b8be1283de390ca59ea0630017ffb13632267418/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/b8be1283de390ca59ea0630017ffb13632267418/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@b8be1283de390ca59ea0630017ffb13632267418/pb.bin"
   ]
 }
