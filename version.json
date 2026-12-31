@@ -1,10 +1,10 @@
 {
-  "name": "PrintBridge-V1.1.115-HP1022提速修复.bin",
-  "version": "1.1.115",
-  "notes": "PrintBridge-V1.1.115-HP1022提速修复.bin",
+  "name": "PrintBridge-V1.1.116-Word转PDF打印.bin",
+  "version": "1.1.116",
+  "notes": "PrintBridge-V1.1.116-Word转PDF打印.bin",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/efa1e413c683b8a4407053c4d6177441a0170536/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/efa1e413c683b8a4407053c4d6177441a0170536/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@efa1e413c683b8a4407053c4d6177441a0170536/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/a4aeddecc8a34f2f6298189d99fd5e36592b7276/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/a4aeddecc8a34f2f6298189d99fd5e36592b7276/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@a4aeddecc8a34f2f6298189d99fd5e36592b7276/pb.bin"
   ]
 }
