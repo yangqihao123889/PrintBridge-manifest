@@ -1,9 +1,9 @@
 {
-  "version": "1.1.102",
-  "notes": "V1.1.102：针对 Canon LBP3000 电脑端打印响应慢：Windows 端限制为 300 dpi（传输量约降为 1/4），并优化 300→600 dpi 缩放与黑白抖动；其他型号与手机端分辨率不变。",
+  "version": "1.1.103",
+  "notes": "V1.1.103：修复 Canon G2010 Windows 电脑端“全页照片”打印一半中断、超时重发：Windows 端改为 100 dpi（整页约 2.9MB，可完整缓存后后台打印），再 3 倍放大到打印机 300 dpi 输出。升级后请在 Windows 删除并重新添加 Canon G2010 打印机以刷新分辨率；其他型号和手机端不变。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/a31e4a44a35a21a86c85f0b68e9c54cb12a2138b/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/a31e4a44a35a21a86c85f0b68e9c54cb12a2138b/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@a31e4a44a35a21a86c85f0b68e9c54cb12a2138b/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/ccc401ec050597fe7ccca953200323e9f5e6e8e8/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/ccc401ec050597fe7ccca953200323e9f5e6e8e8/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@ccc401ec050597fe7ccca953200323e9f5e6e8e8/pb.bin"
   ]
 }
