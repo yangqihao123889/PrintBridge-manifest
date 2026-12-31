@@ -1,10 +1,10 @@
 {
-  "name": "PrintBridge-V1.1.114-京瓷FS1020MFP驱动.bin",
-  "version": "1.1.114",
-  "notes": "PrintBridge-V1.1.114-京瓷FS1020MFP驱动.bin",
+  "name": "PrintBridge-V1.1.115-HP1022提速修复.bin",
+  "version": "1.1.115",
+  "notes": "PrintBridge-V1.1.115-HP1022提速修复.bin",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/a46d048143bc94a024d2703d9da7ee70a3f572e0/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/a46d048143bc94a024d2703d9da7ee70a3f572e0/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@a46d048143bc94a024d2703d9da7ee70a3f572e0/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/efa1e413c683b8a4407053c4d6177441a0170536/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/efa1e413c683b8a4407053c4d6177441a0170536/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@efa1e413c683b8a4407053c4d6177441a0170536/pb.bin"
   ]
 }
