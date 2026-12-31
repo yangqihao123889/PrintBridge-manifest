@@ -1,9 +1,9 @@
 {
-  "version": "1.1.109",
-  "notes": "V1.1.109：设置页「网络流量」新增外网 / 内网分开统计，分别显示上传和下载；外网为云端上报、版本检查、固件 / 驱动下载，内网为电脑、手机等局域网设备的网页访问、打印和扫描。打印驱动和其余功能保持不变。",
+  "version": "1.1.110",
+  "notes": "V1.1.110：给最新完整版固件加入 2027 马年主题皮肤（宣纸朱砂金），侧栏和首页显示马年徽记；打印驱动和其余功能保持不变。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/b8be1283de390ca59ea0630017ffb13632267418/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/b8be1283de390ca59ea0630017ffb13632267418/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@b8be1283de390ca59ea0630017ffb13632267418/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/6cdeae9debdf5608bf044d7335545097af626b93/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/6cdeae9debdf5608bf044d7335545097af626b93/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@6cdeae9debdf5608bf044d7335545097af626b93/pb.bin"
   ]
 }
