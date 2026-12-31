@@ -1,9 +1,9 @@
 {
-  "version": "1.1.101",
-  "notes": "V1.1.101 新增打印记录上报：打印完成后上报设备、型号、来源（手机/电脑/网页/RAW 9100）、文档名、页数、大小、耗时和结果；不保存打印内容。",
+  "version": "1.1.102",
+  "notes": "V1.1.102：① 优化佳能喷墨（G2010 等）桥处理速度：像素转换查表、黑白快速通道、空白与压缩按字扫描；② 同一打印任务短时间重复提交（如 AirPrint 重试）不再重复出纸；包含 V1.1.101 打印记录上报。",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/22ce0af31cf30789286a79fc05dce9e026cff20b/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/22ce0af31cf30789286a79fc05dce9e026cff20b/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@22ce0af31cf30789286a79fc05dce9e026cff20b/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/a70e7305420e68310c08ca3dfddb8578b256ca86/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/a70e7305420e68310c08ca3dfddb8578b256ca86/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@a70e7305420e68310c08ca3dfddb8578b256ca86/pb.bin"
   ]
 }
