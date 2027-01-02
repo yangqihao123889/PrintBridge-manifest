@@ -1,10 +1,10 @@
 {
-  "name": "PrintBridge-V1.1.132-手动双面打印版.bin",
-  "version": "1.1.132",
-  "notes": "PrintBridge-V1.1.132-手动双面打印版.bin",
+  "name": "PrintBridge-V1.1.133-L3110流式打印修复版.bin",
+  "version": "1.1.133",
+  "notes": "PrintBridge-V1.1.133-L3110流式打印修复版.bin",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/9634ab0ec1edebd8044bb1a1c0200dbd6d5b121a/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/9634ab0ec1edebd8044bb1a1c0200dbd6d5b121a/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@9634ab0ec1edebd8044bb1a1c0200dbd6d5b121a/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/0bbf01881b989f3ef64a391ec1cf0959434bc21b/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/0bbf01881b989f3ef64a391ec1cf0959434bc21b/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@0bbf01881b989f3ef64a391ec1cf0959434bc21b/pb.bin"
   ]
 }
