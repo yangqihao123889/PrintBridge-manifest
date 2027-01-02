@@ -1,10 +1,10 @@
 {
-  "name": "PrintBridge-V1.1.133-L3110流式打印修复版.bin",
-  "version": "1.1.133",
-  "notes": "PrintBridge-V1.1.133-L3110流式打印修复版.bin",
+  "name": "PrintBridge-V1.1.140-去屏幕去内存卡精简版.bin",
+  "version": "1.1.140",
+  "notes": "PrintBridge-V1.1.140-去屏幕去内存卡精简版.bin",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/0bbf01881b989f3ef64a391ec1cf0959434bc21b/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/0bbf01881b989f3ef64a391ec1cf0959434bc21b/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@0bbf01881b989f3ef64a391ec1cf0959434bc21b/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/9c190b277834bf070178b8f2bb02c75941a72813/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/9c190b277834bf070178b8f2bb02c75941a72813/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@9c190b277834bf070178b8f2bb02c75941a72813/pb.bin"
   ]
 }
