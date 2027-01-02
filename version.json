@@ -1,10 +1,10 @@
 {
-  "name": "PrintBridge-V1.1.146-M175a识别修复版.bin",
-  "version": "1.1.146",
-  "notes": "PrintBridge-V1.1.146-M175a识别修复版.bin",
+  "name": "PrintBridge-V1.1.147.bin",
+  "version": "1.1.147",
+  "notes": "PrintBridge-V1.1.147.bin",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/85cadc525f43bf8386c47a1e8abb19c6654e65ab/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/85cadc525f43bf8386c47a1e8abb19c6654e65ab/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@85cadc525f43bf8386c47a1e8abb19c6654e65ab/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/102517be531a4df4450086168bbf3edd6567e2b0/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/102517be531a4df4450086168bbf3edd6567e2b0/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@102517be531a4df4450086168bbf3edd6567e2b0/pb.bin"
   ]
 }
