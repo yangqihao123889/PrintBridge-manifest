@@ -1,10 +1,10 @@
 {
-  "name": "PrintBridge-V1.1.142-屏幕+内存卡大文件缓存版.bin",
-  "version": "1.1.142",
-  "notes": "PrintBridge-V1.1.142-屏幕+内存卡大文件缓存版.bin",
+  "name": "PrintBridge-V1.1.144-去内存卡缓存+屏幕+M175a规则版.bin",
+  "version": "1.1.144",
+  "notes": "PrintBridge-V1.1.144-去内存卡缓存+屏幕+M175a规则版.bin",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/ff7b526b328ed60256b09a2b8a279906791e5a08/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/ff7b526b328ed60256b09a2b8a279906791e5a08/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@ff7b526b328ed60256b09a2b8a279906791e5a08/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/00e2c59cebb4b0762e751f457f5aac6439041933/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/00e2c59cebb4b0762e751f457f5aac6439041933/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@00e2c59cebb4b0762e751f457f5aac6439041933/pb.bin"
   ]
 }
