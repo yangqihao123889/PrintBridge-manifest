@@ -1,10 +1,10 @@
 {
-  "name": "PrintBridge-V1.1.150.bin",
-  "version": "1.1.150",
-  "notes": "PrintBridge-V1.1.150.bin",
+  "name": "PrintBridge-V1.1.151.bin",
+  "version": "1.1.151",
+  "notes": "PrintBridge-V1.1.151.bin",
   "urls": [
-    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/a34ea156b5975561948d985fc79053f7e3ac7682/pb.bin",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/a34ea156b5975561948d985fc79053f7e3ac7682/pb.bin",
-    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@a34ea156b5975561948d985fc79053f7e3ac7682/pb.bin"
+    "https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/788882902b51c84645332fb212ed2187aa54e4b2/pb.bin",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yangqihao123889/4f8a9c2d1e7b/788882902b51c84645332fb212ed2187aa54e4b2/pb.bin",
+    "https://cdn.jsdelivr.net/gh/yangqihao123889/4f8a9c2d1e7b@788882902b51c84645332fb212ed2187aa54e4b2/pb.bin"
   ]
 }
